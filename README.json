@@ -108,7 +108,7 @@
                 "open_issues": 5,
                 "owner": "IDEA-Research",
                 "repo": "HumanArt",
-                "stars": 294,
+                "stars": 293,
                 "topics": [
                   "cvpr",
                   "cvpr2023",
@@ -320,7 +320,7 @@
                 "open_issues": 3,
                 "owner": "lllyasviel",
                 "repo": "DanbooRegion",
-                "stars": 400,
+                "stars": 401,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:09:05.031Z"
@@ -847,7 +847,7 @@
                     "open_issues": 461,
                     "owner": "lllyasviel",
                     "repo": "ControlNet",
-                    "stars": 34160,
+                    "stars": 34159,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -1366,7 +1366,7 @@
                     "open_issues": 72,
                     "owner": "SystemErrorWang",
                     "repo": "White-box-Cartoonization",
-                    "stars": 4005,
+                    "stars": 4006,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -1387,7 +1387,7 @@
                     "open_issues": 72,
                     "owner": "SystemErrorWang",
                     "repo": "White-box-Cartoonization",
-                    "stars": 4005,
+                    "stars": 4006,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -1514,7 +1514,7 @@
                     "open_issues": 7,
                     "owner": "youyuge34",
                     "repo": "PI-REC",
-                    "stars": 2060,
+                    "stars": 2061,
                     "topics": [
                       "ai-painting",
                       "auto-painting",
@@ -1596,7 +1596,7 @@
                     "open_issues": 31,
                     "owner": "williamyang1991",
                     "repo": "DualStyleGAN",
-                    "stars": 1683,
+                    "stars": 1685,
                     "topics": [
                       "caricatures",
                       "cvpr2022",
@@ -1736,7 +1736,7 @@
                     "open_issues": 44,
                     "owner": "bilibili",
                     "repo": "Index-anisora",
-                    "stars": 2551,
+                    "stars": 2552,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -1757,7 +1757,7 @@
                     "open_issues": 44,
                     "owner": "bilibili",
                     "repo": "Index-anisora",
-                    "stars": 2551,
+                    "stars": 2552,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -1782,10 +1782,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2025-10-17T05:46:57Z",
-                    "open_issues": 60,
+                    "open_issues": 61,
                     "owner": "ali-vilab",
                     "repo": "VACE",
-                    "stars": 4080,
+                    "stars": 4079,
                     "topics": [
                       "video-editing",
                       "video-generation"
@@ -1830,7 +1830,7 @@
                     "open_issues": 320,
                     "owner": "guoyww",
                     "repo": "AnimateDiff",
-                    "stars": 12306,
+                    "stars": 12308,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -1935,8 +1935,8 @@
                     "id": 1150351048,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-17T06:13:47Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-11-30T20:38:52Z",
+                    "open_issues": 1,
                     "owner": "marc2825",
                     "repo": "GapFill",
                     "stars": 19,
@@ -2018,7 +2018,7 @@
                     "open_issues": 54,
                     "owner": "lllyasviel",
                     "repo": "style2paints",
-                    "stars": 18142,
+                    "stars": 18143,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -2039,7 +2039,7 @@
                     "open_issues": 54,
                     "owner": "lllyasviel",
                     "repo": "style2paints",
-                    "stars": 18142,
+                    "stars": 18143,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -2109,7 +2109,7 @@
                     "open_issues": 0,
                     "owner": "tellurion-kanata",
                     "repo": "ColorizeDiffusionXL",
-                    "stars": 12,
+                    "stars": 13,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -2130,7 +2130,7 @@
                     "open_issues": 6,
                     "owner": "YinHan-Zhang",
                     "repo": "MagicColor",
-                    "stars": 129,
+                    "stars": 130,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -2151,7 +2151,7 @@
                     "open_issues": 0,
                     "owner": "tellurion-kanata",
                     "repo": "colorizeDiffusion",
-                    "stars": 98,
+                    "stars": 99,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -2193,7 +2193,7 @@
                     "open_issues": 0,
                     "owner": "tellurion-kanata",
                     "repo": "colorizeDiffusion",
-                    "stars": 98,
+                    "stars": 99,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -2235,7 +2235,7 @@
                     "open_issues": 14,
                     "owner": "TencentARC",
                     "repo": "ColorFlow",
-                    "stars": 467,
+                    "stars": 468,
                     "topics": [
                       "automatic-colorization",
                       "colorization",
@@ -2476,7 +2476,7 @@
                     "open_issues": 10,
                     "owner": "TencentARC",
                     "repo": "ToonComposer",
-                    "stars": 601,
+                    "stars": 600,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -2692,7 +2692,7 @@
                     "open_issues": 29,
                     "owner": "shitagaki-lab",
                     "repo": "see-through",
-                    "stars": 5983,
+                    "stars": 5999,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -3028,7 +3028,7 @@
                     "open_issues": 58,
                     "owner": "Doubiiu",
                     "repo": "ToonCrafter",
-                    "stars": 6077,
+                    "stars": 6078,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -3143,7 +3143,7 @@
                     "open_issues": 21,
                     "owner": "Kiteretsu77",
                     "repo": "APISR",
-                    "stars": 1147,
+                    "stars": 1148,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -3185,7 +3185,7 @@
                     "open_issues": 650,
                     "owner": "xinntao",
                     "repo": "Real-ESRGAN",
-                    "stars": 37768,
+                    "stars": 37817,
                     "topics": [
                       "amine",
                       "denoise",
@@ -3426,7 +3426,7 @@
                     "open_issues": 1,
                     "owner": "ShuhongChen",
                     "repo": "bizarre-pose-estimator",
-                    "stars": 268,
+                    "stars": 267,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:09:05.031Z"
@@ -4117,7 +4117,7 @@
                 "open_issues": 54,
                 "owner": "lllyasviel",
                 "repo": "style2paints",
-                "stars": 18142,
+                "stars": 18143,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:09:05.031Z"
@@ -4310,7 +4310,7 @@
                 "open_issues": 11,
                 "owner": "pkhungurn",
                 "repo": "talking-head-anime-3-demo",
-                "stars": 1049,
+                "stars": 1050,
                 "topics": [
                   "ai",
                   "anime",
@@ -4368,7 +4368,7 @@
                 "open_issues": 154,
                 "owner": "nagadomi",
                 "repo": "waifu2x",
-                "stars": 28237,
+                "stars": 28238,
                 "topics": [
                   "super-resolution",
                   "torch",
@@ -4393,7 +4393,7 @@
                 "open_issues": 119,
                 "owner": "bloc97",
                 "repo": "Anime4K",
-                "stars": 21701,
+                "stars": 21706,
                 "topics": [
                   "anime",
                   "anime-upscaling",
@@ -4428,7 +4428,7 @@
                 "open_issues": 76,
                 "owner": "bilibili",
                 "repo": "ailab",
-                "stars": 5882,
+                "stars": 5880,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:09:05.031Z"
@@ -4576,7 +4576,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:27:39.088Z",
+    "last_updated": "2026-12-01T10:56:21.623Z",
     "original_repository_info": {
       "archived": false,
       "description": "Papers, repository and other data about anime or manga research. Please let me know if you have information that the list does not include.",
