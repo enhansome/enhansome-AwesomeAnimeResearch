@@ -138,7 +138,7 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
 
   | **Year** | **Conference / Journal** | **Title**                                                                                                                                       | **Links**                                                                                                     |
   | -------- | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-  | 2023     | Arxiv                    | [Adding Conditional Control to Text-to-Image Diffusion Models](https://arxiv.org/pdf/2302.05543.pdf)                                            | [Github](https://github.com/lllyasviel/ControlNet) ⭐ 34,159 \| 🐛 461 \| 🌐 Python \| 📅 2024-02-25           |
+  | 2023     | Arxiv                    | [Adding Conditional Control to Text-to-Image Diffusion Models](https://arxiv.org/pdf/2302.05543.pdf)                                            | [Github](https://github.com/lllyasviel/ControlNet) ⭐ 34,163 \| 🐛 461 \| 🌐 Python \| 📅 2024-02-25           |
   | 2022     | Arxiv                    | [DreamArtist: Towards Controllable One-Shot Text-to-Image Generation via Positive-Negative Prompt-Tuning](https://arxiv.org/pdf/2211.11337.pdf) | [Github](https://github.com/7eu7d7/DreamArtist-stable-diffusion) ⭐ 859 \| 🐛 17 \| 🌐 Python \| 📅 2022-11-23 |
 
   </details>
@@ -189,9 +189,9 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
   | 2020     | MAPR                     | [Interpolation based Anime Face Style Transfer](https://ieeexplore.ieee.org/abstract/document/9237764)                                                                                                                                                                                                          |                                                                                                 |
   | 2020     | ICML                     | [Feature Quantization Improves GAN Training](https://arxiv.org/pdf/2004.02088.pdf)                                                                                                                                                                                                                              | [Github](https://github.com/YangNaruto/FQ-GAN) ⭐ 166 \| 🐛 7 \| 🌐 Python \| 📅 2020-07-19      |
   | 2020     | ECCV                     | [Unpaired Image-to-Image Translation using Adversarial Consistency Loss](https://arxiv.org/pdf/2003.04858.pdf)                                                                                                                                                                                                  | [Github](https://github.com/hyperplane-lab/ACL-GAN) ⭐ 150 \| 🐛 5 \| 🌐 Python \| 📅 2022-12-16 |
-  | 2019     | IJCNN                    | [AttentionGAN: Unpaired Image-to-Image Translation using Attention-Guided Generative Adversarial Networks](https://arxiv.org/pdf/1911.11897.pdf)                                                                                                                                                                | [Github](https://github.com/Ha0Tang/AttentionGAN) ⭐ 685 \| 🐛 19 \| 🌐 Python \| 📅 2023-07-06  |
+  | 2019     | IJCNN                    | [AttentionGAN: Unpaired Image-to-Image Translation using Attention-Guided Generative Adversarial Networks](https://arxiv.org/pdf/1911.11897.pdf)                                                                                                                                                                | [Github](https://github.com/Ha0Tang/AttentionGAN) ⭐ 684 \| 🐛 19 \| 🌐 Python \| 📅 2023-07-06  |
   | 2020     | CVPR                     | [Breaking the cycle—Colleagues are all you need](https://arxiv.org/pdf/1911.10538.pdf)                                                                                                                                                                                                                          | [Github](https://github.com/Onr/Council-GAN) ⭐ 263 \| 🐛 4 \| 🌐 Python \| 📅 2020-10-19        |
-  | 2020     | ICLR                     | [U-GAT-IT: Unsupervised Generative Attentional Networks with Adaptive Layer-Instance Normalization for Image-to-Image Translation](https://arxiv.org/pdf/1907.10830.pdf)                                                                                                                                        | [Github](https://github.com/taki0112/UGATIT) ⭐ 6,103 \| 🐛 56 \| 🌐 Python \| 📅 2021-05-20     |
+  | 2020     | ICLR                     | [U-GAT-IT: Unsupervised Generative Attentional Networks with Adaptive Layer-Instance Normalization for Image-to-Image Translation](https://arxiv.org/pdf/1907.10830.pdf)                                                                                                                                        | [Github](https://github.com/taki0112/UGATIT) ⭐ 6,102 \| 🐛 56 \| 🌐 Python \| 📅 2021-05-20     |
 
   </details>
 
@@ -307,10 +307,10 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
 
   | **Year** | **Conference / Journal** | **Title**                                                                                                                                                                                                                             | **Links**                                                                                               |
   | -------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-  | 2025     | ICCV                     | [VACE: All-in-One Video Creation and Editing](https://arxiv.org/pdf/2503.07598)                                                                                                                                                       | [Github](https://github.com/ali-vilab/VACE) ⭐ 4,079 \| 🐛 61 \| 🌐 Python \| 📅 2025-10-17              |
+  | 2025     | ICCV                     | [VACE: All-in-One Video Creation and Editing](https://arxiv.org/pdf/2503.07598)                                                                                                                                                       | [Github](https://github.com/ali-vilab/VACE) ⭐ 4,084 \| 🐛 61 \| 🌐 Python \| 📅 2025-10-17              |
   | 2025     | ICCV                     | [LayerAnimate: Layer-level Control for Animation](https://openaccess.thecvf.com/content/ICCV2025/papers/Yang_LayerAnimate_Layer-level_Control_for_Animation_ICCV_2025_paper.pdf)                                                      | [Github](https://github.com/IamCreateAI/LayerAnimate) ⭐ 199 \| 🐛 0 \| 🌐 Python \| 📅 2025-08-22       |
   | 2025     | CVPR                     | [PhysAnimator: Physics-Guided Generative Cartoon Animation](https://openaccess.thecvf.com/content/CVPR2025/papers/Xie_PhysAnimator_Physics-Guided_Generative_Cartoon_Animation_CVPR_2025_paper.pdf)                                   | [HP](https://xpandora.github.io/PhysAnimator/)                                                          |
-  | 2024     | ICLR                     | [ANIMATEDIFF: ANIMATE YOUR PERSONALIZEDTEXT-TO-IMAGE DIFFUSION MODELS WITHOUTSPECIFIC TUNING](https://arxiv.org/pdf/2307.04725)                                                                                                       | [Github](https://github.com/guoyww/AnimateDiff) ⭐ 12,308 \| 🐛 320 \| 🌐 Python \| 📅 2024-07-31        |
+  | 2024     | ICLR                     | [ANIMATEDIFF: ANIMATE YOUR PERSONALIZEDTEXT-TO-IMAGE DIFFUSION MODELS WITHOUTSPECIFIC TUNING](https://arxiv.org/pdf/2307.04725)                                                                                                       | [Github](https://github.com/guoyww/AnimateDiff) ⭐ 12,307 \| 🐛 320 \| 🌐 Python \| 📅 2024-07-31        |
   | 2024     | Arxiv                    | [AnimateDiff-Lightning: Cross-Model Diffusion Distillation](https://arxiv.org/pdf/2403.12706)                                                                                                                                         | [HF](https://huggingface.co/ByteDance/AnimateDiff-Lightning)                                            |
   | 2024     | TCSVT                    | [Hierarchical Feature Warping and Blending for Talking Head Animation](https://gwern.net/doc/ai/anime/2024-zhang.pdf)                                                                                                                 |                                                                                                         |
   | 2023     | TMM                      | [Language-Guided Face Animation by Recurrent StyleGAN-based Generator](https://arxiv.org/pdf/2208.05617.pdf)                                                                                                                          | [Github](https://github.com/TiankaiHang/language-guided-animation) ⭐ 20 \| 🐛 0 \| 📅 2023-04-23        |
@@ -337,7 +337,7 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
   | 2022     | CHI                      | [FlatMagic: Improving Flat Colorization through AI-driven Design for Digital Comic Professionals](https://dl.acm.org/doi/10.1145/3491102.3502075)                                                                                                                                              | [Github](https://cragl.cs.gmu.edu/flatmagic/)                                                      |
   | 2022     | ICCIR                    | [Attention-Based Unsupervised Sketch Colorization of Anime Avatar](https://dl.acm.org/doi/abs/10.1145/3548608.3559316)                                                                                                                                                                         |                                                                                                    |
   | 2023     | IEEE Access              | [Robust Manga Page Colorization via Coloring Latent Space](https://ieeexplore.ieee.org/document/10278137)                                                                                                                                                                                      |                                                                                                    |
-  | 2026     | CHI                      | [No Pixel Left Behind: Filling Gaps in Anime Colorization](https://dl.acm.org/doi/pdf/10.1145/3772318.3790968)                                                                                                                                                                                 | [Github](https://github.com/marc2825/GapFill) ⭐ 19 \| 🐛 1 \| 🌐 Python \| 📅 2026-11-30           |
+  | 2026     | CHI                      | [No Pixel Left Behind: Filling Gaps in Anime Colorization](https://dl.acm.org/doi/pdf/10.1145/3772318.3790968)                                                                                                                                                                                 | [Github](https://github.com/marc2825/GapFill) ⭐ 19 \| 🐛 0 \| 🌐 Python \| 📅 2026-12-02           |
   | 2026     | WACV                     | [Diverse Sketch Colorization with Content-Enhanced Style Representation and Recolorization Distillation](https://openaccess.thecvf.com/content/WACV2026/papers/Mao_Diverse_Sketch_Colorization_with_Content-Enhanced_Style_Representation_and_Recolorization_Distillation_WACV_2026_paper.pdf) | [Github]()                                                                                         |
 
   </details>
@@ -365,7 +365,7 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
   | 2019     | TAAI                     | [Interactive Anime Sketch Colorization with Style Consistency via a Deep Residual Neural Network](https://ieeexplore.ieee.org/document/8959911)                                                                                                                                       |                                                                                                                                          |
   | 2019     | CVMP                     | [PaintsTorch: a User-Guided Anime Line Art Colorization Tool with Double Generator Conditional Adversarial Network](https://dl.acm.org/doi/10.1145/3359998.3369401)                                                                                                                   |                                                                                                                                          |
   | 2019     | Engineering Letters      | [Anime Sketch Coloring with Swish-gated Residual U-net and Spectrally Normalized GAN](http://www.engineeringletters.com/issues_v27/issue_3/EL_27_3_01.pdf)                                                                                                                            | [Github](https://github.com/pradeeplam/Anime-Sketch-Coloring-with-Swish-Gated-Residual-UNet) ⭐ 213 \| 🐛 8 \| 🌐 Python \| 📅 2022-11-21 |
-  | 2018     | ACM-TG                   | [Two-stage Sketch Colorization](https://github.com/lllyasviel/style2paints/blob/master/papers/sa.pdf) ⭐ 18,143 \| 🐛 54 \| 🌐 JavaScript \| 📅 2023-08-01                                                                                                                             | [Github](https://github.com/lllyasviel/style2paints) ⭐ 18,143 \| 🐛 54 \| 🌐 JavaScript \| 📅 2023-08-01                                 |
+  | 2018     | ACM-TG                   | [Two-stage Sketch Colorization](https://github.com/lllyasviel/style2paints/blob/master/papers/sa.pdf) ⭐ 18,142 \| 🐛 54 \| 🌐 JavaScript \| 📅 2023-08-01                                                                                                                             | [Github](https://github.com/lllyasviel/style2paints) ⭐ 18,142 \| 🐛 54 \| 🌐 JavaScript \| 📅 2023-08-01                                 |
   | 2018     | ACM-MC                   | [User-Guided Deep Anime Line Art Colorization with Conditional Adversarial Networks](https://arxiv.org/pdf/1808.03240.pdf)                                                                                                                                                            | [Github](https://github.com/orashi/AlacGAN) ⭐ 90 \| 🐛 5 \| 🌐 Python \| 📅 2018-11-10                                                   |
   | 2018     | Neurocomputing           | [Auto-painter: Cartoon Image Generation from Sketch by Using Conditional Wasserstein Generative Adversarial Networks](https://arxiv.org/pdf/1705.01908.pdf)                                                                                                                           | [Github](https://github.com/irfanICMLL/Auto_painter) ⭐ 133 \| 🐛 5 \| 🌐 Python \| 📅 2020-11-05                                         |
   | 2018     | EG                       | [A Fast and Efficient Semi-guided Algorithm for Flat Coloring Line-arts](https://hal.archives-ouvertes.fr/hal-01891876/document)                                                                                                                                                      |                                                                                                                                          |
@@ -445,7 +445,7 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
   | 2025     | ICCV                     | [LongAnimation: Long Animation Generation with Dynamic Global-Local Memory](https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_LongAnimation_Long_Animation_Generation_with_Dynamic_Global-Local_Memory_ICCV_2025_paper.pdf)                                                | [Github](https://github.com/CN-makers/LongAnimation) ⭐ 226 \| 🐛 4 \| 🌐 Python \| 📅 2025-07-17      |
   | 2025     | CVPR                     | [AniDoc: Animation Creation Made Easier](https://openaccess.thecvf.com/content/CVPR2025/papers/Meng_AniDoc_Animation_Creation_Made_Easier_CVPR_2025_paper.pdf)                                                                                                                      | [Github](https://github.com/ant-research/AniDoc) ⭐ 582 \| 🐛 5 \| 🌐 Python \| 📅 2025-04-15          |
   | 2025     | Arxiv                    | [InstanceAnimator: Multi-Instance Sketch Video Colorization](https://arxiv.org/pdf/2603.25357)                                                                                                                                                                                      | [Github](https://github.com/YinHan-Zhang/InstanceAnimator) ⭐ 12 \| 🐛 1 \| 🌐 Python \| 📅 2026-07-27 |
-  | 2024     | ACM-TG                   | [LVCD: Reference-based Lineart Video Colorization with Diffusion Models](https://dl.acm.org/doi/pdf/10.1145/3687910)                                                                                                                                                                | [Github](https://github.com/luckyhzt/LVCD) ⭐ 201 \| 🐛 13 \| 🌐 Python \| 📅 2025-01-06               |
+  | 2024     | ACM-TG                   | [LVCD: Reference-based Lineart Video Colorization with Diffusion Models](https://dl.acm.org/doi/pdf/10.1145/3687910)                                                                                                                                                                | [Github](https://github.com/luckyhzt/LVCD) ⭐ 202 \| 🐛 13 \| 🌐 Python \| 📅 2025-01-06               |
   | 2023     | PR                       | [Coloring anime line art videos with transformation region enhancement network](https://www.sciencedirect.com/science/article/pii/S0031320323002625?casa_token=evjknkPkujoAAAAA:a0kjRw6hy3aaO9UAkINCtXYlELCDMDQu5RykR6k7qNeRPaYsaBfR8_PNSg0R-MsIs3vOCePOTfYh)                       |                                                                                                       |
   | 2021     | ICCV                     | [The Animation Transformer: Visual Correspondence via Segment Matching](https://arxiv.org/pdf/2109.02614.pdf)                                                                                                                                                                       | [Video](https://cadmium.app/)                                                                         |
   | 2021     | WACV                     | [Line Art Correlation Matching Feature Transfer Network for Automatic Animation Colorization](https://openaccess.thecvf.com/content/WACV2021/papers/Zhang_Line_Art_Correlation_Matching_Feature_Transfer_Network_for_Automatic_Animation_WACV_2021_paper.pdf)                       |                                                                                                       |
@@ -479,7 +479,7 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
 
   | **Year** | **Conference / Journal** | **Title**                                                                                                                                                                                                                                        | **Links**                                                                                               |   |
   | -------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- | - |
-  | 2026     | SIGGRAPH                 | [See-through: Single-image Layer Decomposition for Anime Characters](https://dl.acm.org/doi/epdf/10.1145/3799902.3811209)                                                                                                                        | [Github](https://github.com/shitagaki-lab/see-through) ⭐ 5,999 \| 🐛 29 \| 🌐 Python \| 📅 2026-11-14   |   |
+  | 2026     | SIGGRAPH                 | [See-through: Single-image Layer Decomposition for Anime Characters](https://dl.acm.org/doi/epdf/10.1145/3799902.3811209)                                                                                                                        | [Github](https://github.com/shitagaki-lab/see-through) ⭐ 6,018 \| 🐛 30 \| 🌐 Python \| 📅 2026-11-14   |   |
   | 2024     | Arxiv                    | [Re:Draw - Context Aware Translation as a Controllable Method for Artistic Production](https://arxiv.org/pdf/2401.03499.pdf)                                                                                                                     |                                                                                                         |   |
   | 2023     | Arxiv                    | [DreamTuner: Single Image is Enough for Subject-Driven Generation](https://arxiv.org/pdf/2312.13691)                                                                                                                                             |                                                                                                         |   |
   | 2023     | Arxiv                    | [Instance-guided Cartoon Editing with a Large-scale Dataset](https://arxiv.org/pdf/2312.01943.pdf)                                                                                                                                               |                                                                                                         |   |
@@ -526,7 +526,7 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
 
   | **Year** | **Conference / Journal** | **Title**                                                                                                                                                                | **Links**                                                                                                      |
   | -------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
-  | 2024     | ACM-TG                   | [ToonCrafter: Generative Cartoon Interpolation](https://dl.acm.org/doi/epdf/10.1145/3687761)                                                                             | [Github](https://github.com/Doubiiu/ToonCrafter) ⭐ 6,078 \| 🐛 58 \| 🌐 Python \| 📅 2025-03-19                |
+  | 2024     | ACM-TG                   | [ToonCrafter: Generative Cartoon Interpolation](https://dl.acm.org/doi/epdf/10.1145/3687761)                                                                             | [Github](https://github.com/Doubiiu/ToonCrafter) ⭐ 6,079 \| 🐛 58 \| 🌐 Python \| 📅 2025-03-19                |
   | 2023     | MTA                      | [Automatic Animation Inbetweening](https://link.springer.com/article/10.1007/s11042-023-17354-x)                                                                         |                                                                                                                |
   | 2023     | ICCV                     | [Deep Geometrized Cartoon Line Inbetweening](https://openaccess.thecvf.com/content/ICCV2023/papers/Siyao_Deep_Geometrized_Cartoon_Line_Inbetweening_ICCV_2023_paper.pdf) | [Github](https://github.com/lisiyao21/animeinbet) ⭐ 373 \| 🐛 9 \| 🌐 Python \| 📅 2024-04-15                  |
   | 2022     | ICIP                     | [Enhanced Deep Animation Video Interpolation](https://arxiv.org/pdf/2206.12657.pdf)                                                                                      | [Github](https://github.com/laomao0/AutoSktFI) ⭐ 5 \| 🐛 1 \| 📅 2022-08-02                                    |
@@ -545,7 +545,7 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
   | 2024     | CVPR                     | [APISR: Anime Production Inspired Real-World Anime Super-Resolution](https://arxiv.org/pdf/2403.01598.pdf)               | [Github](https://github.com/Kiteretsu77/APISR) ⭐ 1,148 \| 🐛 21 \| 🌐 Python \| 📅 2025-10-16     |
   | 2022     | NeurIPS                  | [AnimeSR: Learning Real-World Super-Resolution Models for Animation Videos](https://arxiv.org/pdf/2206.07038.pdf)        | [Github](https://github.com/TencentARC/AnimeSR) ⭐ 377 \| 🐛 11 \| 🌐 Python \| 📅 2023-08-18      |
   | 2022     | Sensors                  | [A Transformer-Based Model for Super-Resolution of Anime Image](https://www.mdpi.com/1424-8220/22/21/8126)               |                                                                                                   |
-  | 2021     | ICCV Workshop            | [Real-ESRGAN: Training Real-World Blind Super-Resolution with Pure Synthetic Data](https://arxiv.org/pdf/2107.10833.pdf) | [Github](https://github.com/xinntao/Real-ESRGAN) ⭐ 37,817 \| 🐛 650 \| 🌐 Python \| 📅 2024-08-06 |
+  | 2021     | ICCV Workshop            | [Real-ESRGAN: Training Real-World Blind Super-Resolution with Pure Synthetic Data](https://arxiv.org/pdf/2107.10833.pdf) | [Github](https://github.com/xinntao/Real-ESRGAN) ⭐ 37,852 \| 🐛 650 \| 🌐 Python \| 📅 2024-08-06 |
   | 2021     | JSCI                     | [Enhancement of Anime Imaging Enlargement using Modified Super-Resolution CNN](https://arxiv.org/pdf/2110.02321.pdf)     | [Github](https://github.com/TanakitInt/SRCNN-anime) ⚠️ Archived                                   |
 
   </details>
@@ -555,7 +555,7 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
 
   | **Year** | **Conference / Journal** | **Title**                                                                                       | **Links**                                                                                       |
   | -------- | ------------------------ | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-  | 2025     | arXiv                    | [ToonOut: Fine-tuned Background-Removal for Anime Characters](https://arxiv.org/pdf/2509.06839) | [Github](https://github.com/MatteoKartoon/BiRefNet) ⭐ 109 \| 🐛 1 \| 🌐 Python \| 📅 2026-06-12 |
+  | 2025     | arXiv                    | [ToonOut: Fine-tuned Background-Removal for Anime Characters](https://arxiv.org/pdf/2509.06839) | [Github](https://github.com/MatteoKartoon/BiRefNet) ⭐ 110 \| 🐛 1 \| 🌐 Python \| 📅 2026-06-12 |
 
     </details>
 
@@ -871,7 +871,7 @@ Summary of github or other types of projects that are related to anime or manga 
 
   ### GANs
 
-  * [makegirlsmoe](https://github.com/makegirlsmoe/makegirlsmoe_web) ⭐ 3,422 | 🐛 41 | 🌐 JavaScript | 📅 2022-12-08
+  * [makegirlsmoe](https://github.com/makegirlsmoe/makegirlsmoe_web) ⭐ 3,423 | 🐛 41 | 🌐 JavaScript | 📅 2022-12-08
   * [jayleicn/AnimeGAN](https://github.com/jayleicn/animeGAN) ⭐ 1,280 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2022-08-24
   * [tdrussell/IllustrationGAN](https://github.com/tdrussell/IllustrationGAN) ⭐ 267 | 🐛 3 | 🌐 Python | 📅 2016-08-31
   * [ANIME305/Anime-GAN-tensorflow](https://github.com/ANIME305/Anime-GAN-tensorflow) ⭐ 197 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2018-12-13
@@ -883,7 +883,7 @@ Summary of github or other types of projects that are related to anime or manga 
 
   ### Diffusion models
 
-  * [harubaru/waifu-diffusion](https://github.com/harubaru/waifu-diffusion) ⭐ 1,913 | 🐛 5 | 🌐 Python | 📅 2023-02-16
+  * [harubaru/waifu-diffusion](https://github.com/harubaru/waifu-diffusion) ⭐ 1,912 | 🐛 5 | 🌐 Python | 📅 2023-02-16
   * [DGSpitzer/Cyberpunk-Anime-Diffusion](https://huggingface.co/DGSpitzer/Cyberpunk-Anime-Diffusion)
   * [NovelAI](https://novelai.net/)
   * [Stable Diffusion Models](https://cyberes.github.io/stable-diffusion-models/)
@@ -893,7 +893,7 @@ Summary of github or other types of projects that are related to anime or manga 
 * <details>
     <summary>Image-to-Image Tranlation</summary>
 
-  * [TachibanaYoshino/AnimeGANv2](https://github.com/TachibanaYoshino/AnimeGANv2) ⭐ 5,374 | 🐛 52 | 🌐 Python | 📅 2024-08-27
+  * [TachibanaYoshino/AnimeGANv2](https://github.com/TachibanaYoshino/AnimeGANv2) ⭐ 5,377 | 🐛 52 | 🌐 Python | 📅 2024-08-27
   * [experience-ml/cartoonize](https://github.com/experience-ml/cartoonize) ⭐ 624 | 🐛 14 | 🌐 Python | 📅 2023-09-12
   * [SystemErrorWang/FacialCartoonization](https://github.com/SystemErrorWang/FacialCartoonization) ⭐ 284 | 🐛 7 | 🌐 Python | 📅 2020-10-03
   * [Aixile/chainer-cyclegan](https://github.com/Aixile/chainer-cyclegan) ⭐ 240 | 🐛 3 | 🌐 Python | 📅 2017-09-16
@@ -907,7 +907,7 @@ Summary of github or other types of projects that are related to anime or manga 
 * <details>
     <summary>Automatic Line Art Colorization</summary>
 
-  * [style2paints](https://github.com/lllyasviel/style2paints) ⭐ 18,143 | 🐛 54 | 🌐 JavaScript | 📅 2023-08-01
+  * [style2paints](https://github.com/lllyasviel/style2paints) ⭐ 18,142 | 🐛 54 | 🌐 JavaScript | 📅 2023-08-01
   * [PaintsChainer](https://github.com/pfnet/PaintsChainer) ⭐ 3,757 | 🐛 43 | 🌐 Jupyter Notebook | 📅 2019-01-06
   * [sanjay235/Sketch2Color-anime-translation](https://github.com/sanjay235/Sketch2Color-anime-translation) ⭐ 115 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2020-10-21
   * [Pengxiao-Wang/Style2Paints\_V3](https://github.com/Pengxiao-Wang/Style2Paints_V3) ⭐ 93 | 🐛 6 | 🌐 Python | 📅 2019-04-19
@@ -930,9 +930,9 @@ Summary of github or other types of projects that are related to anime or manga 
 * <details>
     <summary>Super Resolution</summary>
 
-  * [waifu2x](https://github.com/nagadomi/waifu2x) ⭐ 28,238 | 🐛 154 | 🌐 Lua | 📅 2023-05-04
-  * [Anime4K](https://github.com/bloc97/Anime4K) ⭐ 21,706 | 🐛 119 | 🌐 Jupyter Notebook | 📅 2024-08-17
-  * [Real-CUGAN](https://github.com/bilibili/ailab/blob/main/Real-CUGAN/README_EN.md) ⭐ 5,880 | 🐛 76 | 🌐 Python | 📅 2023-08-02
+  * [waifu2x](https://github.com/nagadomi/waifu2x) ⭐ 28,237 | 🐛 154 | 🌐 Lua | 📅 2023-05-04
+  * [Anime4K](https://github.com/bloc97/Anime4K) ⭐ 21,711 | 🐛 119 | 🌐 Jupyter Notebook | 📅 2024-08-17
+  * [Real-CUGAN](https://github.com/bilibili/ailab/blob/main/Real-CUGAN/README_EN.md) ⭐ 5,881 | 🐛 76 | 🌐 Python | 📅 2023-08-02
   * [goldhuang/SRGAN-PyTorch](https://github.com/goldhuang/SRGAN-PyTorch) ⭐ 87 | 🐛 4 | 🌐 Python | 📅 2018-12-15
 
   </details>
@@ -948,7 +948,7 @@ Summary of github or other types of projects that are related to anime or manga 
 * <details>
     <summary>Landmark Detection</summary>
 
-  * [Anime Face Detector using mmdet and mmpose](https://github.com/hysts/anime-face-detector) ⭐ 548 | 🐛 13 | 🌐 Python | 📅 2026-07-05
+  * [Anime Face Detector using mmdet and mmpose](https://github.com/hysts/anime-face-detector) ⭐ 549 | 🐛 13 | 🌐 Python | 📅 2026-07-05
   * [Anime face landmark detection by deep cascaded regression](https://github.com/kanosawa/anime_face_landmark_detection) ⭐ 253 | 🐛 2 | 🌐 Python | 📅 2019-11-16
 
   </details>
@@ -986,4 +986,4 @@ Summary of github or other types of projects that are related to anime or manga 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
